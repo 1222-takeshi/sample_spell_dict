@@ -74,9 +74,14 @@
         "planing"
     ],
     "words": [
+        "CPPLINT",
+        "cpplint",
+        "isort",
         "keyrings",
         "keyserver",
+        "markdownlint",
         "rosdistro",
+        "shellcheck",
         "streetsidesoftware",
         "yolo",
         "yolov"
